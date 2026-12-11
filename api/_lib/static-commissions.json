@@ -37,5 +37,18 @@
     "mimeType": "image/webp",
     "width": 2048,
     "height": 2048
+  },
+  {
+    "id": "static_nikamrgnn_20261211",
+    "artistName": "nikamrgnn",
+    "artistLink": "https://toyhou.se/nikamrgnn",
+    "date": "2026-12-11",
+    "description": "",
+    "gridIndex": null,
+    "imageUrl": "/custom/commissions/nikamrgnn-2026-12-11.webp",
+    "iconUrl": "/custom/commissions/icons/nikamrgnn-2026-12-11.png",
+    "mimeType": "image/webp",
+    "width": 2000,
+    "height": 2000
   }
 ]
